@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Términos y Condiciones | Zowl Web Design</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            blue: '#0066ff',
+                            blueDark: '#0052cc',
+                            orange: '#f97316',
+                            orangeDark: '#ea580c',
+                        }
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s ease-out',
+                        'slide-up': 'slideUp 0.6s ease-out',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(20px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gradient-text {
+            background: linear-gradient(135deg, #0066ff 0%, #f97316 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+        .section-reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .section-reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .policy-card {
+            transition: all 0.3s ease;
+            border-left: 4px solid transparent;
+        }
+        .policy-card:hover {
+            border-left-color: #f97316;
+            transform: translateX(5px);
+            box-shadow: 0 10px 40px -10px rgba(0, 102, 255, 0.15);
+        }
+        .checkbox-custom:checked + div {
+            background-color: #0066ff;
+            border-color: #0066ff;
+        }
+        .checkbox-custom:checked + div svg {
+            display: block;
+        }
+    </style>
+</head>
+<body class="font-sans bg-slate-50 text-slate-800 antialiased overflow-x-hidden">
+
+    <!-- Progress Bar -->
+    <div class="fixed top-0 left-0 w-full h-1 bg-gray-200 z-50">
+        <div id="progress-bar" class="h-full bg-gradient-to-r from-brand-blue to-brand-orange w-0 transition-all duration-300"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="fixed w-full top-0 z-40 glass-effect shadow-sm transition-all duration-300" id="header">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 bg-gradient-to-br from-brand-blue to-brand-orange rounded-lg flex items-center justify-center text-white font-bold text-xl shadow-lg">
+                        Z
+                    </div>
+                    <div>
+                        <h1 class="text-2xl font-bold text-slate-900 tracking-tight">ZOWL</h1>
+                        <p class="text-xs text-brand-orange font-semibold tracking-wider">WEB DESIGN</p>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center gap-4">
+                    <div class="text-right">
+                        <p class="text-sm font-semibold text-slate-700">Carlos Andrés Ovalle Marín</p>
+                        <p class="text-xs text-slate-500">Ingeniero de Software & CEO</p>
+                    </div>
+                    <div class="h-10 w-10 bg-slate-100 rounded-full flex items-center justify-center text-brand-blue">
+                        <i class="fas fa-code"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-16 bg-white relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-blue-50 to-white opacity-50"></div>
+        <div class="absolute top-0 right-0 w-96 h-96 bg-brand-orange/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+        
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <div class="section-reveal">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-100 text-brand-blue text-sm font-medium mb-6 border border-blue-200">
+                    <i class="fas fa-file-contract text-brand-orange"></i>
+                    <span>Documento Contractual</span>
+                </div>
+                <h1 class="text-4xl md:text-5xl font-bold text-slate-900 mb-6 leading-tight">
+                    Términos y <span class="gradient-text">Condiciones de Servicio</span>
+                </h1>
+                <p class="text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed">
+                    Por favor, revise cuidadosamente nuestras políticas de trabajo, garantías y condiciones comerciales 
+                    antes de iniciar su proyecto con Zowl Web Design.
+                </p>
+                <div class="mt-6 flex flex-wrap justify-center gap-4 text-sm text-slate-500">
+                    <span class="flex items-center gap-2"><i class="fas fa-map-marker-alt text-brand-orange"></i> Bogotá, Colombia</span>
+                    <span class="flex items-center gap-2"><i class="fas fa-envelope text-brand-orange"></i> zowlwebdesign@gmail.com</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-6">
+
+        <!-- Nota Legal Breve -->
+        <section class="section-reveal bg-blue-50 border border-blue-200 rounded-xl p-6 flex items-start gap-4">
+            <div class="w-10 h-10 bg-brand-blue rounded-full flex items-center justify-center text-white flex-shrink-0">
+                <i class="fas fa-info"></i>
+            </div>
+            <div>
+                <h3 class="font-bold text-slate-900 mb-1">Información Tributaria</h3>
+                <p class="text-sm text-slate-700">
+                    Zowl Web Design opera como persona natural no responsable de IVA conforme al Art. 437 del Estatuto Tributario. 
+                    Se emitirá <strong>Cuenta de Cobro</strong> como documento equivalente. El cliente debe practicar retención en la fuente 
+                    si es agente retenedor según las tarifas establecidas (2% servicios técnicos).
+                </p>
+            </div>
+        </section>
+
+        <!-- Políticas de Contrato -->
+        <section class="section-reveal space-y-4">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="h-px flex-1 bg-gradient-to-r from-transparent via-slate-300 to-transparent"></div>
+                <h2 class="text-2xl font-bold text-slate-900">Políticas de Contrato</h2>
+                <div class="h-px flex-1 bg-gradient-to-r from-transparent via-slate-300 to-transparent"></div>
+            </div>
+
+            <!-- Alcance del Servicio -->
+            <div class="policy-card bg-white rounded-xl shadow-md p-6 hover:shadow-xl">
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 bg-brand-blue/10 rounded-lg flex items-center justify-center text-brand-blue text-xl flex-shrink-0">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <div class="flex-1">
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">1. Alcance del Servicio</h3>
+                        <ul class="space-y-2 text-slate-600 text-sm">
+                            <li class="flex items-start gap-2">
+                                <i class="fas fa-check text-brand-orange mt-1 text-xs"></i>
+                                <span>El alcance exacto del proyecto se define en la propuesta técnica y comercial aceptada por ambas partes.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fas fa-check text-brand-orange mt-1 text-xs"></i>
+                                <span>Cualquier funcionalidad adicional no especificada en la propuesta inicial requerirá un nuevo cotización y ajuste de tiempos.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fas fa-check text-brand-orange mt-1 text-xs"></i>
+                                <span>Se entrega el código fuente completo al finalizar el proyecto salvo acuerdo diferente.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Condiciones de Pago -->
+            <div class="policy-card bg-white rounded-xl shadow-md p-6 hover:shadow-xl">
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 bg-brand-orange/10 rounded-lg flex items-center justify-center text-brand-orange text-xl flex-shrink-0">
+                        <i class="fas fa-money-bill-wave"></i>
+                    </div>
+                    <div class="flex-1">
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">2. Condiciones de Pago</h3>
+                        <div class="grid md:grid-cols-2 gap-4 mt-3">
+                            <div class="bg-slate-50 rounded-lg p-4 border border-slate-200">
+                                <h4 class="font-semibold text-slate-900 text-sm mb-2 flex items-center gap-2">
+                                    <i class="fas fa-hand-holding-usd text-brand-blue"></i>
+                                    Anticipo (50%)
+                                </h4>
+                                <p class="text-xs text-slate-600">
+                                    Inicio de proyecto una vez confirmada la consignación. Este valor no es reembolsable una vez iniciado el desarrollo.
+                                </p>
+                            </div>
+                            <div class="bg-slate-50 rounded-lg p-4 border border-slate-200">
+                                <h4 class="font-semibold text-slate-900 text-sm mb-2 flex items-center gap-2">
+                                    <i class="fas fa-check-circle text-brand-orange"></i>
+                                    Liquidación (50%)
+                                </h4>
+                                <p class="text-xs text-slate-600">
+                                    Pago contra entrega final. El sitio se publica y se entregan accesos una vez cancelado el saldo total.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="mt-4 p-3 bg-yellow-50 border border-yellow-200 rounded-lg">
+                            <p class="text-xs text-yellow-800">
+                                <i class="fas fa-exclamation-circle mr-1"></i>
+                                <strong>Importante:</strong> Los tiempos de desarrollo comienzan a contar desde el día hábil siguiente a la confirmación del pago del anticipo.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tiempos de Entrega -->
+            <div class="policy-card bg-white rounded-xl shadow-md p-6 hover:shadow-xl">
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center text-green-600 text-xl flex-shrink-0">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="flex-1">
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">3. Tiempos de Entrega</h3>
+                        <ul class="space-y-2 text-slate-600 text-sm">
+                            <li class="flex items-start gap-2">
+                                <i class="fas fa-calendar-check text-brand-blue mt-1 text-xs"></i>
+                                <span>Los tiempos estimados son de <strong>15 a 45 días hábiles</strong> dependiendo de la complejidad del proyecto.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fas fa-pause-circle text-brand-orange mt-1 text-xs"></i>
+                                <span>El cronograma se pausa si el cliente no entrega contenidos (textos, imágenes, logos) dentro de los 5 días hábiles solicitados.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fas fa-redo text-brand-blue mt-1 text-xs"></i>
+                                <span>Se incluyen <strong>3 rondas de revisiones</strong> sin costo adicional. Cambios mayores después de estas rondas pueden generar costos extras.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Propiedad Intelectual -->
+            <div class="policy-card bg-white rounded-xl shadow-md p-6 hover:shadow-xl">
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center text-purple-600 text-xl flex-shrink-0">
+                        <i class="fas fa-copyright"></i>
+                    </div>
+                    <div class="flex-1">
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">4. Propiedad Intelectual y Contenidos</h3>
+                        <ul class="space-y-2 text-slate-600 text-sm">
+                            <li class="flex items-start gap-2">
+                                <i class="fas fa-user-shield text-brand-orange mt-1 text-xs"></i>
+                                <span>El cliente garantiza tener los derechos sobre todos los materiales proporcionados (imágenes, textos, logos, videos).</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fas fa-code text-brand-blue mt-1 text-xs"></i>
+                                <span>Una vez cancelado el proyecto, el cliente adquiere los derechos de uso del código desarrollado específicamente para su proyecto.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fas fa-image text-brand-orange mt-1 text-xs"></i>
+                                <span>Zowl puede mostrar el proyecto en su portafolio salvo que se acuerde confidencialidad por escrito.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Garantías -->
+            <div class="policy-card bg-white rounded-xl shadow-md p-6 hover:shadow-xl">
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 bg-teal-100 rounded-lg flex items-center justify-center text-teal-600 text-xl flex-shrink-0">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="flex-1">
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">5. Garantías y Soporte</h3>
+                        <div class="space-y-3">
+                            <div class="flex items-start gap-3 p-3 bg-teal-50 rounded-lg border border-teal-100">
+                                <i class="fas fa-tools text-teal-600 mt-0.5"></i>
+                                <div>
+                                    <h4 class="font-semibold text-slate-900 text-sm">Garantía de 30 días</h4>
+                                    <p class="text-xs text-slate-600 mt-1">
+                                        Se corrigen errores técnicos o de funcionamiento sin costo durante los 30 días posteriores a la entrega final.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3 p-3 bg-blue-50 rounded-lg border border-blue-100">
+                                <i class="fas fa-bug text-brand-blue mt-0.5"></i>
+                                <div>
+                                    <h4 class="font-semibold text-slate-900 text-sm">No cubre</h4>
+                                    <p class="text-xs text-slate-600 mt-1">
+                                        Modificaciones de diseño, cambios de funcionalidad, actualización de contenidos o daños por modificaciones de terceros.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cancelación y Reembolso -->
+            <div class="policy-card bg-white rounded-xl shadow-md p-6 hover:shadow-xl">
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center text-red-600 text-xl flex-shrink-0">
+                        <i class="fas fa-ban"></i>
+                    </div>
+                    <div class="flex-1">
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">6. Cancelación y Reembolso</h3>
+                        <ul class="space-y-2 text-slate-600 text-sm">
+                            <li class="flex items-start gap-2">
+                                <i class="fas fa-times-circle text-red-500 mt-1 text-xs"></i>
+                                <span>El anticipo del 50% <strong>no es reembolsable</strong> una vez iniciado el trabajo de diseño o programación.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fas fa-pause text-brand-orange mt-1 text-xs"></i>
+                                <span>Si el proyecto se pausa por más de 30 días por parte del cliente sin entregar contenidos requeridos, se cobrará recargo del 10% para reactivación.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fas fa-handshake text-brand-blue mt-1 text-xs"></i>
+                                <span>En caso de fuerza mayor, se buscará un acuerdo mutuo para la terminación del contrato.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Confidencialidad -->
+            <div class="policy-card bg-white rounded-xl shadow-md p-6 hover:shadow-xl">
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center text-indigo-600 text-xl flex-shrink-0">
+                        <i class="fas fa-user-secret"></i>
+                    </div>
+                    <div class="flex-1">
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">7. Confidencialidad</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Ambas partes se comprometen a mantener confidencial toda la información sensible intercambiada durante el proyecto. 
+                            Zowl Web Design no compartirá datos de acceso, estrategias de negocio ni información personal del cliente con terceros.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Responsabilidades -->
+        <section class="section-reveal bg-gradient-to-br from-slate-900 to-slate-800 rounded-2xl shadow-2xl p-8 text-white relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-64 h-64 bg-brand-blue/20 rounded-full blur-3xl"></div>
+            
+            <h2 class="text-2xl font-bold mb-6 text-center relative z-10">Responsabilidades</h2>
+            
+            <div class="grid md:grid-cols-2 gap-6 relative z-10">
+                <div>
+                    <h3 class="font-semibold mb-3 text-brand-orange flex items-center gap-2">
+                        <i class="fas fa-laptop-code"></i> Zowl Web Design
+                    </h3>
+                    <ul class="space-y-2 text-sm text-slate-300">
+                        <li>• Desarrollar según especificaciones acordadas</li>
+                        <li>• Cumplir con los tiempos establecidos (sujeto a entrega de contenidos)</li>
+                        <li>• Mantener comunicación semanal de avances</li>
+                        <li>• Entregar código limpio y documentado</li>
+                        <li>• Capacitar al cliente en el uso del sitio (si aplica)</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-semibold mb-3 text-brand-blue flex items-center gap-2">
+                        <i class="fas fa-user-tie"></i> Cliente
+                    </h3>
+                    <ul class="space-y-2 text-sm text-slate-300">
+                        <li>• Proporcionar contenidos completos y de calidad</li>
+                        <li>• Responder solicitudes de revisión en máximo 3 días hábiles</li>
+                        <li>• Realizar pagos oportunos según cronograma</li>
+                        <li>• Proporcionar accesos necesarios (dominio, hosting, etc.)</li>
+                        <li>• Revisar y aprobar etapas del proyecto a tiempo</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Aceptación -->
+        <section class="section-reveal text-center py-12">
+            <div class="bg-white rounded-2xl shadow-xl p-8 border-2 border-brand-blue/20 max-w-2xl mx-auto">
+                <div class="w-16 h-16 bg-gradient-to-br from-brand-blue to-brand-orange rounded-full flex items-center justify-center text-white text-2xl mx-auto mb-4 shadow-lg">
+                    <i class="fas fa-file-signature"></i>
+                </div>
+                <h2 class="text-2xl font-bold text-slate-900 mb-3">¿Listo para iniciar su proyecto?</h2>
+                <p class="text-slate-600 mb-6">
+                    He leído y acepto los términos y condiciones, políticas de pago, garantías y alcance de servicios descritos anteriormente.
+                </p>
+                
+                <button onclick="showClientForm()" class="group relative inline-flex items-center justify-center px-8 py-4 text-lg font-bold text-white transition-all duration-200 bg-gradient-to-r from-brand-blue to-brand-blueDark rounded-full focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-brand-blue hover:shadow-2xl hover:scale-105 transform">
+                    <span class="relative flex items-center gap-3">
+                        Aceptar y Solicitar Proyecto
+                        <i class="fas fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                    </span>
+                </button>
+                
+                <p class="mt-4 text-xs text-slate-500">
+                    <i class="fas fa-lock mr-1"></i> Al hacer clic, será redirigido al formulario de solicitud
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Client Form Modal -->
+    <div id="clientFormModal" class="fixed inset-0 z-50 hidden overflow-y-auto" aria-labelledby="modal-title" role="dialog" aria-modal="true">
+        <div class="flex items-end justify-center min-h-screen pt-4 px-4 pb-20 text-center sm:block sm:p-0">
+            <div class="fixed inset-0 bg-slate-900/75 transition-opacity backdrop-blur-sm" aria-hidden="true" onclick="closeClientForm()"></div>
+
+            <span class="hidden sm:inline-block sm:align-middle sm:h-screen" aria-hidden="true">&#8203;</span>
+
+            <div class="inline-block align-bottom bg-white rounded-2xl text-left overflow-hidden shadow-xl transform transition-all sm:my-8 sm:align-middle sm:max-w-2xl sm:w-full">
+                <div class="bg-gradient-to-r from-brand-blue to-brand-blueDark px-6 py-4 flex justify-between items-center">
+                    <h3 class="text-xl font-bold text-white flex items-center gap-2">
+                        <i class="fas fa-rocket"></i>
+                        Solicitud de Proyecto
+                    </h3>
+                    <button onclick="closeClientForm()" class="text-white/80 hover:text-white transition-colors">
+                        <i class="fas fa-times text-xl"></i>
+                    </button>
+                </div>
+
+                <form id="clientForm" class="p-6 md:p-8 space-y-6" action="https://formsubmit.co/zowlwebdesign@gmail.com" method="POST">
+                    <!-- Configuración FormSubmit -->
+                    <input type="hidden" name="_subject" value="Nueva Solicitud de Proyecto - Zowl Web Design">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_next" value="https://zowlwebdesign.com/gracias.html">
+                    
+                    <!-- Información Personal -->
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-2">Nombre Completo *</label>
+                            <input type="text" name="nombre" required class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 outline-none transition-all" placeholder="Nombre y apellidos">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-2">Correo Electrónico *</label>
+                            <input type="email" name="email" required class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 outline-none transition-all" placeholder="cliente@empresa.com">
+                        </div>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-2">Teléfono *</label>
+                            <input type="tel" name="telefono" required class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 outline-none transition-all" placeholder="+57 300 000 0000">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-2">Ciudad *</label>
+                            <input type="text" name="ciudad" required class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 outline-none transition-all" placeholder="Bogotá">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-700 mb-2">Empresa / Razón Social</label>
+                        <input type="text" name="empresa" class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 outline-none transition-all" placeholder="Nombre de la empresa (si aplica)">
+                    </div>
+
+                    <!-- Detalle del Proyecto -->
+                    <div class="border-t border-slate-200 pt-6">
+                        <h4 class="text-lg font-bold text-slate-900 mb-4 flex items-center gap-2">
+                            <i class="fas fa-briefcase text-brand-orange"></i>
+                            Detalle del Proyecto
+                        </h4>
+                        
+                        <div class="mb-4">
+                            <label class="block text-sm font-semibold text-slate-700 mb-2">Tipo de Servicio *</label>
+                            <select name="tipo_servicio" required class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 outline-none transition-all">
+                                <option value="">Seleccione el servicio...</option>
+                                <option value="Diseño Web Completo">Diseño Web Completo</option>
+                                <option value="Landing Page">Landing Page</option>
+                                <option value="Tienda Virtual (E-commerce)">Tienda Virtual (E-commerce)</option>
+                                <option value="Rediseño Web">Rediseño Web</option>
+                                <option value="Mantenimiento Web">Mantenimiento Web</option>
+                                <option value="Aplicación Web">Aplicación Web</option>
+                                <option value="Otro">Otro (especificar en descripción)</option>
+                            </select>
+                        </div>
+
+                        <div class="grid md:grid-cols-2 gap-4 mb-4">
+                            <div>
+                                <label class="block text-sm font-semibold text-slate-700 mb-2">Presupuesto Aproximado</label>
+                                <select name="presupuesto" class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 outline-none transition-all">
+                                    <option value="">Seleccione rango...</option>
+                                    <option value="$1.000.000 - $3.000.000">$1.000.000 - $3.000.000</option>
+                                    <option value="$3.000.000 - $5.000.000">$3.000.000 - $5.000.000</option>
+                                    <option value="$5.000.000 - $10.000.000">$5.000.000 - $10.000.000</option>
+                                    <option value="$10.000.000 - $20.000.000">$10.000.000 - $20.000.000</option>
+                                    <option value="Más de $20.000.000">Más de $20.000.000</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-slate-700 mb-2">¿Tiene dominio y hosting?</label>
+                                <select name="dominio_hosting" class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 outline-none transition-all">
+                                    <option value="">Seleccione...</option>
+                                    <option value="Si, tengo ambos">Sí, tengo ambos</option>
+                                    <option value="Solo dominio">Solo dominio</option>
+                                    <option value="Necesito ayuda">Necesito ayuda con eso</option>
+                                    <option value="No estoy seguro">No estoy seguro</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-2">Descripción del Proyecto *</label>
+                            <textarea name="descripcion" required rows="4" class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 outline-none transition-all resize-none" placeholder="Describa su proyecto: objetivos, funcionalidades especiales, referencias de sitios que le gusten, público objetivo, etc."></textarea>
+                        </div>
+                    </div>
+
+                    <!-- Aceptaciones Legales -->
+                    <div class="bg-slate-50 rounded-xl p-6 border border-slate-200 space-y-4">
+                        <h4 class="font-bold text-slate-900 flex items-center gap-2">
+                            <i class="fas fa-check-double text-brand-blue"></i>
+                            Confirmaciones Requeridas
+                        </h4>
+                        
+                        <label class="flex items-start gap-3 cursor-pointer group">
+                            <input type="checkbox" name="acepta_terminos" required class="checkbox-custom hidden">
+                            <div class="w-5 h-5 border-2 border-slate-300 rounded flex items-center justify-center flex-shrink-0 mt-0.5 transition-all group-hover:border-brand-blue">
+                                <svg class="w-3 h-3 text-white hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
+                            </div>
+                            <span class="text-sm text-slate-700">
+                                Acepto los <strong>términos y condiciones</strong>, políticas de pago (50% anticipo, 50% contra entrega), 
+                                tiempos de desarrollo y garantías descritas en este documento.
+                            </span>
+                        </label>
+
+                        <label class="flex items-start gap-3 cursor-pointer group">
+                            <input type="checkbox" name="acepta_iva" required class="checkbox-custom hidden">
+                            <div class="w-5 h-5 border-2 border-slate-300 rounded flex items-center justify-center flex-shrink-0 mt-0.5 transition-all group-hover:border-brand-blue">
+                                <svg class="w-3 h-3 text-white hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
+                            </div>
+                            <span class="text-sm text-slate-700">
+                                Entiendo que Zowl Web Design opera como <strong>persona natural no responsable de IVA</strong> 
+                                y se emitirá Cuenta de Cobro como documento válido de transacción.
+                            </span>
+                        </label>
+
+                        <label class="flex items-start gap-3 cursor-pointer group">
+                            <input type="checkbox" name="acepta_datos" required class="checkbox-custom hidden">
+                            <div class="w-5 h-5 border-2 border-slate-300 rounded flex items-center justify-center flex-shrink-0 mt-0.5 transition-all group-hover:border-brand-blue">
+                                <svg class="w-3 h-3 text-white hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
+                            </div>
+                            <span class="text-sm text-slate-700">
+                                Autorizo el tratamiento de mis datos personales conforme a la <strong>Ley 1581 de 2012</strong> 
+                                para fines contractuales y de contacto comercial.
+                            </span>
+                        </label>
+                    </div>
+
+                    <!-- Submit -->
+                    <div class="pt-4">
+                        <button type="submit" class="w-full bg-gradient-to-r from-brand-blue to-brand-blueDark hover:from-brand-blueDark hover:to-brand-blue text-white font-bold py-4 rounded-lg shadow-lg transform transition-all hover:scale-[1.02] flex items-center justify-center gap-2">
+                            <i class="fas fa-paper-plane"></i>
+                            Enviar Solicitud de Proyecto
+                        </button>
+                        <p class="text-center text-xs text-slate-500 mt-3">
+                            <i class="fas fa-lock mr-1"></i> 
+                            La información se enviará directamente a zowlwebdesign@gmail.com
+                        </p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Notification -->
+    <div id="successNotification" class="fixed bottom-4 right-4 bg-green-500 text-white px-6 py-4 rounded-lg shadow-2xl transform translate-y-20 opacity-0 transition-all duration-500 z-[60] flex items-center gap-3 max-w-md">
+        <div class="bg-white/20 rounded-full p-2">
+            <i class="fas fa-check text-2xl"></i>
+        </div>
+        <div>
+            <h4 class="font-bold">¡Solicitud Enviada!</h4>
+            <p class="text-sm text-green-100">Revisaremos su proyecto y responderemos en menos de 24 horas.</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white py-12 mt-20">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <div class="w-8 h-8 bg-gradient-to-br from-brand-blue to-brand-orange rounded flex items-center justify-center text-white font-bold">Z</div>
+                        <span class="text-xl font-bold">ZOWL WEB DESIGN</span>
+                    </div>
+                    <p class="text-slate-400 text-sm">
+                        Transformando ideas en experiencias digitales excepcionales. 
+                        Desarrollo web profesional en Bogotá, Colombia.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4 text-brand-orange">Contacto</h4>
+                    <ul class="space-y-2 text-sm text-slate-400">
+                        <li><i class="fas fa-user mr-2"></i> Carlos Andrés Ovalle Marín</li>
+                        <li><i class="fas fa-envelope mr-2"></i> zowlwebdesign@gmail.com</li>
+                        <li><i class="fas fa-map-marker-alt mr-2"></i> Bogotá D.C., Colombia</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4 text-brand-orange">Legal</h4>
+                    <ul class="space-y-2 text-sm text-slate-400">
+                        <li>• Persona Natural No Responsable de IVA</li>
+                        <li>• Cuenta de Cobro como documento equivalente</li>
+                        <li>• Régimen SIMPLE de Tributación</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-slate-800 pt-8 text-center text-sm text-slate-500">
+                <p>&copy; 2024 Zowl Web Design. Todos los derechos reservados.</p>
+                <p class="mt-2">Carlos Andrés Ovalle Marín - Ingeniero de Software</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Progress bar on scroll
+        window.addEventListener('scroll', () => {
+            const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            document.getElementById('progress-bar').style.width = scrolled + '%';
+            
+            const header = document.getElementById('header');
+            if (winScroll > 50) {
+                header.classList.add('shadow-md');
+            } else {
+                header.classList.remove('shadow-md');
+            }
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.section-reveal').forEach(el => observer.observe(el));
+
+        // Modal Functions
+        function showClientForm() {
+            const modal = document.getElementById('clientFormModal');
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeClientForm() {
+            const modal = document.getElementById('clientFormModal');
+            modal.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modal on Escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeClientForm();
+            }
+        });
+
+        // Form handling con FormSubmit
+        document.getElementById('clientForm').addEventListener('submit', function(e) {
+            // Mostrar notificación de éxito
+            const notification = document.getElementById('successNotification');
+            notification.classList.remove('translate-y-20', 'opacity-0');
+            
+            // Cerrar modal después de un momento
+            setTimeout(() => {
+                closeClientForm();
+            }, 1000);
+            
+            // Ocultar notificación después de 5 segundos
+            setTimeout(() => {
+                notification.classList.add('translate-y-20', 'opacity-0');
+            }, 5000);
+            
+            // El formulario se enviará normalmente a FormSubmit
+        });
+    </script>
+</body>
+</html>
